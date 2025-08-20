@@ -1,0 +1,6 @@
+.logo {
+  width: 150px;   /* عرض اللوجو */
+  height: auto;   /* يخلي الطول يتظبط تلقائي */
+  display: block;
+  margin: 10px auto; /* يخلي اللوجو في النص */
+}
